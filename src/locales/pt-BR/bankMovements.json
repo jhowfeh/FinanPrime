@@ -1,0 +1,138 @@
+{
+  "bankMovements": {
+    "title": "Movimentações bancárias",
+    "subtitle": "Movimentos importados do extrato bancário",
+
+    "columns": {
+      "date": "Data",
+      "description": "Descrição",
+      "amount": "Valor",
+      "status": "Status",
+      "link": "Vínculo",
+      "actions": "Ações"
+    },
+
+    "filters": {
+      "search": "Buscar descrição",
+      "status": "Status",
+      "statusAll": "Todos",
+      "period": "Período",
+      "periodAll": "Todo o período",
+      "last7": "Últimos 7 dias",
+      "last30": "Últimos 30 dias",
+      "last90": "Últimos 90 dias"
+    },
+
+    "status": {
+      "pending": "Pendente",
+      "reconciled": "Conciliado"
+    },
+
+    "linked": "Vinculado",
+    "notLinked": "Não vinculado",
+
+    "actions": {
+      "reconcile": "Conciliar",
+      "unreconcile": "Desconciliar",
+      "createTransaction": "Criar lançamento",
+      "delete": "Excluir"
+    },
+
+    "confirmDelete": "Deseja realmente excluir este movimento?",
+
+    "reconcile": {
+      "title": "Conciliar movimento bancário",
+      "movement": "Movimento bancário",
+
+      "chooseTransaction": "Escolha o lançamento",
+      "chooseFinancialEntries": "Escolha os lançamentos",
+
+      "suggestions": "Sugestões automáticas",
+
+      "placeholders": {
+        "financialEntry": "Selecione um lançamento"
+      },
+
+      "hints": {
+        "financialEntry": "Escolha o lançamento que corresponde a este movimento bancário.",
+        "financialEntryMany": "Você pode adicionar vários lançamentos e informar o valor alocado para cada um."
+      },
+
+      "actions": {
+        "add": "Adicionar",
+        "confirm": "Conciliar"
+      },
+
+      "selected": "Lançamentos selecionados",
+      "emptySelected": "Nenhum lançamento selecionado ainda.",
+      "allocation": {
+        "amount": "Valor alocado"
+      },
+
+      "summary": {
+        "allocated": "Total alocado",
+        "remaining": "Restante"
+      },
+
+      "errors": {
+        "overallocatedMovement": "O total alocado ultrapassa o valor do movimento. Ajuste os valores."
+      }
+    },
+
+    "notifications": {
+      "reconciled": {
+        "title": "Movimento conciliado",
+        "message": "O movimento bancário foi conciliado com sucesso.",
+        "already": "Este movimento já estava conciliado."
+      },
+
+      "replaced": {
+        "title": "Conciliação atualizada",
+        "message": "A conciliação do movimento foi atualizada com sucesso."
+      },
+
+      "unreconciled": {
+        "title": "Conciliação removida",
+        "message": "A conciliação do movimento bancário foi removida com sucesso."
+      },
+
+      "overallocatedMovement": "O valor informado ultrapassa o disponível do movimento.",
+      "overallocatedEntry": "O valor informado ultrapassa o valor disponível do lançamento.",
+
+      "error": {
+        "title": "Erro na conciliação",
+        "message": "Não foi possível conciliar o movimento bancário."
+      },
+
+      "deleted": {
+        "title": "Movimento excluído",
+        "message": "O movimento bancário foi excluído."
+      }
+    },
+
+    "createTransaction": {
+      "title": "Criar lançamento a partir do movimento",
+      "notifications": {
+        "created": {
+          "title": "Lançamento criado",
+          "message": "O lançamento foi criado com sucesso a partir do movimento bancário."
+        },
+        "error": {
+          "title": "Erro ao criar lançamento",
+          "message": "Não foi possível criar o lançamento a partir do movimento bancário."
+        }
+      }
+    },
+
+    "messages": {
+      "reconciledSuccess": "Movimento conciliado com sucesso.",
+      "reconciledError": "Não foi possível conciliar o movimento.",
+      "unreconciledSuccess": "Conciliação removida com sucesso.",
+      "unreconciledError": "Não foi possível remover a conciliação.",
+
+      "selectTransaction": "Selecione ao menos um lançamento para conciliar.",
+      "selectEntries": "Selecione ao menos um lançamento para conciliar.",
+      "invalidAllocation": "Informe um valor válido para cada lançamento selecionado."
+    }
+  }
+}

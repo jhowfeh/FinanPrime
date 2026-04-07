@@ -1,0 +1,45 @@
+@font-face {
+  font-family: 'icomoon';
+  src:  url('fonts/icomoon.eot?35uwws');
+  src:  url('fonts/icomoon.eot?35uwws#iefix') format('embedded-opentype'),
+    url('fonts/icomoon.ttf?35uwws') format('truetype'),
+    url('fonts/icomoon.woff?35uwws') format('woff'),
+    url('fonts/icomoon.svg?35uwws#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="ji-"], [class*=" ji-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.ji-square:before {
+  content: "\e900";
+}
+.ji-one-square:before {
+  content: "\e901";
+}
+.ji-two-square:before {
+  content: "\e902";
+}
+.ji-three-square:before {
+  content: "\e903";
+}
+.ji-full-square:before {
+  content: "\e904";
+}
+.ji-quarter-square:before {
+  content: "\e905";
+}

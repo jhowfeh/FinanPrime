@@ -1,0 +1,53 @@
+{
+  "bankImport": {
+    "title": "Importar extrato bancário",
+
+    "fields": {
+      "account": "Conta",
+      "file": "Arquivo OFX"
+    },
+
+    "hints": {
+      "account": "Selecione a conta para a qual o extrato será importado.",
+      "file": "Selecione um arquivo OFX (.ofx) exportado pelo banco."
+    },
+
+    "actions": {
+      "import": "Importar"
+    },
+
+    "messages": {
+      "success": "Extrato importado com sucesso.",
+      "error": "Não foi possível importar o extrato.",
+      "noFile": "Selecione um arquivo OFX.",
+      "noAccount": "Selecione uma conta para importar o extrato.",
+      "invalidFile": "Arquivo inválido. Envie um arquivo OFX."
+    },
+
+    "log": {
+      "start": "Iniciando importação",
+      "account": "Conta",
+      "parsed": "Arquivo parseado",
+      "foundMovements": "{count} movimentos encontrados.",
+      "result": "Inseridos: {inserted}, Atualizados: {updated}, Ignorados: {skipped}.",
+      "error": "Erro durante a importação"
+    },
+
+    "summary": {
+      "title": "Resumo",
+      "period": "Período",
+      "totals": "Totais",
+      "total": "Total",
+      "credits": "Créditos",
+      "debits": "Débitos",
+      "importResult": "Resultado da importação",
+      "inserted": "Inseridos",
+      "updated": "Atualizados",
+      "skipped": "Ignorados"
+    },
+
+    "empty": {
+      "noAccounts": "Nenhuma conta disponível para importação OFX (a instituição precisa ter OFX habilitado)."
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "account": {
+    "title": "Accounts",
+
+    "fields": {
+      "name": "Account name",
+      "type": "Type",
+      "institution": "Institution",
+      "initialBalance": "Opening balance",
+      "color": "Color",
+      "order": "Display order",
+      "archived": "Archived"
+    },
+
+    "types": {
+      "checking": "Checking account",
+      "savings": "Savings account",
+      "wallet": "Wallet",
+      "creditCard": "Credit card",
+      "other": "Other"
+    },
+
+    "placeholders": {
+      "name": "e.g. Main account",
+      "color": "e.g. #03A9F4"
+    },
+
+    "hints": {
+      "institution": "Select the bank or financial institution for this account.",
+      "initialBalance": "Opening balance used only as a reference for historical calculations.",
+      "order": "Number used to sort account display (lower comes first)."
+    },
+
+    "list": {
+      "subtitle": "Manage your bank accounts, wallets, and credit cards.",
+      "new": "New account",
+      "showArchived": "Show archived",
+      "hideArchived": "Hide archived",
+      "status": "Status",
+      "active": "Active",
+      "archived": "Archived",
+      "actions": "Actions"
+    },
+
+    "messages": {
+      "created": "Account created successfully!",
+      "updated": "Account updated successfully!",
+      "deleted": "Account removed successfully!",
+      "confirmDelete": "Do you really want to delete this account?",
+
+      "createdSuccess": "Account created successfully!",
+      "createdError": "Could not create the account.",
+
+      "updatedSuccess": "Account updated successfully!",
+      "updatedError": "Could not update the account.",
+
+      "confirmArchive": "Do you really want to archive this account?",
+      "archivedSuccess": "Account archived.",
+      "archivedError": "Could not archive the account.",
+
+      "confirmUnarchive": "Do you really want to unarchive this account?",
+      "unarchivedSuccess": "Account unarchived.",
+      "unarchivedError": "Could not unarchive the account."
+    }
+  }
+}

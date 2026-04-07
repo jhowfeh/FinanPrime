@@ -1,0 +1,66 @@
+{
+  "source": {
+    "title": "Fontes",
+
+    "fields": {
+      "name": "Nome",
+      "type": "Tipo",
+      "description": "Descrição",
+      "contactInfo": "Informações de contato",
+      "icon": "Ícone (PrimeIcons)",
+      "color": "Cor",
+      "isArchived": "Arquivada"
+    },
+
+    "types": {
+      "income": "Receita",
+      "expense": "Despesa",
+      "both": "Ambas"
+    },
+
+    "placeholders": {
+      "name": "Ex: Empresa X, Freelance, Cliente Y",
+      "contactInfo": "Ex: email, telefone",
+      "icon": "Ex: pi pi-users, pi pi-briefcase",
+      "description": "Descrição opcional"
+    },
+
+    "hints": {
+      "iconExample": "Use qualquer classe do PrimeIcons, como 'pi pi-users' ou 'pi pi-briefcase'."
+    },
+
+    "list": {
+      "subtitle": "Gerencie as fontes de receitas e despesas.",
+      "new": "Nova fonte",
+      "showArchived": "Mostrar arquivadas",
+      "hideArchived": "Esconder arquivadas",
+      "status": "Status",
+      "active": "Ativa",
+      "archived": "Arquivada",
+      "actions": "Ações",
+      "createdAt": "Criada em",
+      "noContactInfo": "Sem contato informado"
+    },
+
+    "messages": {
+      "created": "Fonte criada com sucesso!",
+      "updated": "Fonte atualizada com sucesso!",
+      "deleted": "Fonte removida com sucesso!",
+      "confirmDelete": "Deseja realmente excluir esta fonte?",
+      "confirmArchive": "Deseja realmente arquivar esta fonte?",
+      "confirmUnarchive": "Deseja realmente desarquivar esta fonte?",
+      
+      "createdSuccess": "Fonte criada com sucesso!",
+      "createdError": "Não foi possível criar a fonte.",
+
+      "updatedSuccess": "Fonte atualizada com sucesso!",
+      "updatedError": "Não foi possível atualizar a fonte.",
+
+      "archivedSuccess": "Fonte arquivada.",
+      "archivedError": "Não foi possível arquivar a fonte.",
+
+      "unarchivedSuccess": "Fonte desarquivada.",
+      "unarchivedError": "Não foi possível desarquivar a fonte."
+    }
+  }
+}

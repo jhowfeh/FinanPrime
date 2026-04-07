@@ -1,0 +1,10 @@
+{
+  "common": {
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "select": "Selecione...",
+
+    "success": "Sucesso",
+    "error": "Erro"
+  }
+}

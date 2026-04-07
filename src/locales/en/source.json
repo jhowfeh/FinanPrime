@@ -1,0 +1,53 @@
+{
+  "source": {
+    "title": "Sources",
+
+    "fields": {
+      "name": "Name",
+      "type": "Type",
+      "description": "Description",
+      "contactInfo": "Contact info",
+      "icon": "Icon (PrimeIcons)",
+      "color": "Color",
+      "isArchived": "Archived"
+    },
+
+    "types": {
+      "income": "Income",
+      "expense": "Expense",
+      "both": "Both"
+    },
+
+    "placeholders": {
+      "name": "Ex: Company X, Freelancer, Client Y",
+      "contactInfo": "Ex: email, phone",
+      "icon": "Ex: pi pi-users, pi pi-briefcase",
+      "description": "Optional description"
+    },
+
+    "hints": {
+      "iconExample": "Use any PrimeIcons class such as 'pi pi-users' or 'pi pi-briefcase'."
+    },
+
+    "list": {
+      "subtitle": "Manage your income and expense sources.",
+      "new": "New source",
+      "showArchived": "Show archived",
+      "hideArchived": "Hide archived",
+      "status": "Status",
+      "active": "Active",
+      "archived": "Archived",
+      "actions": "Actions",
+      "createdAt": "Created at",
+      "noContactInfo": "No contact info"
+    },
+
+    "messages": {
+      "created": "Source created successfully!",
+      "updated": "Source updated successfully!",
+      "deleted": "Source removed successfully!",
+      "confirmDelete": "Do you really want to delete this source?",
+      "confirmArchive": "Do you really want to archive this source?"
+    }
+  }
+}

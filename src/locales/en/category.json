@@ -1,0 +1,55 @@
+{
+  "category": {
+    "title": "Categories",
+
+    "fields": {
+      "name": "Category name",
+      "type": "Type",
+      "description": "Description",
+      "parent": "Parent category",
+      "noParent": "No parent",
+      "budgetLimit": "Budget limit",
+      "color": "Color",
+      "icon": "Icon (PrimeIcons or FontAwesome)",
+      "isFixed": "Fixed (recurring)",
+      "isArchived": "Archived"
+    },
+
+    "types": {
+      "income": "Income",
+      "expense": "Expense",
+      "both": "Both"
+    },
+
+    "placeholders": {
+      "name": "Ex: Salary, Food, Transport",
+      "description": "Optional description",
+      "icon": "Ex: pi pi-shopping-bag, pi pi-home"
+    },
+
+    "hints": {
+      "iconExample": "Use any PrimeIcons or FontAwesome class, such as 'pi pi-wallet' or 'pi pi-home'."
+    },
+
+    "list": {
+      "subtitle": "Manage your income and expense categories.",
+      "new": "New category",
+      "showArchived": "Show archived",
+      "hideArchived": "Hide archived",
+      "status": "Status",
+      "active": "Active",
+      "archived": "Archived",
+      "actions": "Actions",
+      "fixed": "Fixed",
+      "variable": "Variable"
+    },
+
+    "messages": {
+      "created": "Category created successfully!",
+      "updated": "Category updated successfully!",
+      "deleted": "Category deleted successfully!",
+      "confirmDelete": "Do you really want to delete this category?",
+      "confirmArchive": "Do you really want to archive this category?"
+    }
+  }
+}

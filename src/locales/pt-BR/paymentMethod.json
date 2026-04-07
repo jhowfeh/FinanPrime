@@ -1,0 +1,82 @@
+{
+    "paymentMethod": {
+    "title": "Métodos de Pagamento",
+
+    "fields": {
+      "name": "Nome",
+      "type": "Tipo",
+      "description": "Descrição",
+      "provider": "Banco / Operadora",
+      "account": "Conta preferencial (opcional)",
+      "lastDigits": "Últimos dígitos",
+      "billingDay": "Dia de fechamento da fatura",
+      "dueDay": "Dia de vencimento",
+      "color": "Cor",
+      "icon": "Ícone (PrimeIcons ou FontAwesome)",
+      "isArchived": "Arquivado"
+    },
+
+    "types": {
+      "pix": "Pix",
+      "creditCard": "Cartão de crédito",
+      "debitCard": "Cartão de débito",
+      "cash": "Dinheiro",
+      "bankTransfer": "Transferência bancária",
+      "boleto": "Boleto",
+      "other": "Outro"
+    },
+
+    "placeholders": {
+      "name": "Ex: Carteira, Nubank, Itaú Crédito",
+      "provider": "Ex: Nubank, Itaú, Bradesco",
+      "account": "Nenhuma conta",
+      "lastDigits": "Ex: 1234",
+      "icon": "Ex: pi pi-credit-card, pi pi-wallet",
+      "description": "Descrição opcional"
+    },
+
+    "hints": {
+      "lastDigits": "Use apenas os 4 últimos dígitos do cartão (se aplicável).",
+      "billingDay": "Dia em que a fatura é fechada (apenas para cartão de crédito).",
+      "dueDay": "Dia de vencimento da fatura (apenas para cartão de crédito).",
+      "iconExample": "Use qualquer classe do PrimeIcons ou FontAwesome, como 'pi pi-credit-card' ou 'pi pi-wallet'.",
+      "account": "Usada como sugestão ao selecionar este método de pagamento."
+    },
+
+    "list": {
+      "subtitle": "Gerencie cartões, Pix, dinheiro e outros métodos de pagamento.",
+      "new": "Novo método",
+      "showArchived": "Mostrar arquivados",
+      "hideArchived": "Esconder arquivados",
+      "status": "Status",
+      "active": "Ativo",
+      "archived": "Arquivado",
+      "actions": "Ações",
+      "billingDue": "Fechamento / Vencimento",
+      "billing": "Fechamento",
+      "due": "Vencimento",
+      "notApplicable": "Não se aplica",
+      "noProvider": "Sem provedor informado"
+    },
+
+    "messages": {
+      "created": "Método de pagamento criado com sucesso!",
+      "updated": "Método de pagamento atualizado com sucesso!",
+      "deleted": "Método de pagamento removido com sucesso!",
+      "confirmDelete": "Deseja realmente excluir este método de pagamento?",
+      "confirmArchive": "Deseja realmente arquivar este método?",
+
+      "createdSuccess": "Método de pagamento criado com sucesso!",
+      "createdError": "Não foi possível criar o método de pagamento.",
+
+      "updatedSuccess": "Método de pagamento atualizado com sucesso!",
+      "updatedError": "Não foi possível atualizar o método de pagamento.",
+
+      "archivedSuccess": "Método de pagamento arquivado.",
+      "archivedError": "Não foi possível arquivar o método de pagamento.",
+
+      "unarchivedSuccess": "Método de pagamento desarquivado.",
+      "unarchivedError": "Não foi possível desarquivar o método de pagamento."
+    }
+  }
+}

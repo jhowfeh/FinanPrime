@@ -1,0 +1,67 @@
+{
+  "paymentMethod": {
+    "title": "Payment Methods",
+
+    "fields": {
+      "name": "Name",
+      "type": "Type",
+      "description": "Description",
+      "provider": "Bank / Provider",
+      "lastDigits": "Last digits",
+      "billingDay": "Billing closing day",
+      "dueDay": "Due day",
+      "color": "Color",
+      "icon": "Icon (PrimeIcons or FontAwesome)",
+      "isArchived": "Archived"
+    },
+
+    "types": {
+      "pix": "Pix",
+      "creditCard": "Credit card",
+      "debitCard": "Debit card",
+      "cash": "Cash",
+      "bankTransfer": "Bank transfer",
+      "boleto": "Boleto",
+      "other": "Other"
+    },
+
+    "placeholders": {
+      "name": "Ex: Wallet, Nubank, Itaú Credit",
+      "provider": "Ex: Nubank, Itaú, Chase Bank",
+      "lastDigits": "Ex: 1234",
+      "icon": "Ex: pi pi-credit-card, pi pi-wallet",
+      "description": "Optional description"
+    },
+
+    "hints": {
+      "lastDigits": "Use only the last 4 digits of the card (if applicable).",
+      "billingDay": "Day the invoice closes (credit cards only).",
+      "dueDay": "Invoice due date (credit cards only).",
+      "iconExample": "Use any PrimeIcons class such as 'pi pi-credit-card' or 'pi pi-wallet'."
+    },
+
+    "list": {
+      "subtitle": "Manage cards, Pix, cash and other payment methods.",
+      "new": "New method",
+      "showArchived": "Show archived",
+      "hideArchived": "Hide archived",
+      "status": "Status",
+      "active": "Active",
+      "archived": "Archived",
+      "actions": "Actions",
+      "billingDue": "Billing / Due date",
+      "billing": "Billing",
+      "due": "Due",
+      "notApplicable": "Not applicable",
+      "noProvider": "No provider info"
+    },
+
+    "messages": {
+      "created": "Payment method created successfully!",
+      "updated": "Payment method updated successfully!",
+      "deleted": "Payment method removed successfully!",
+      "confirmDelete": "Do you really want to delete this payment method?",
+      "confirmArchive": "Do you really want to archive this method?"
+    }
+  }
+}

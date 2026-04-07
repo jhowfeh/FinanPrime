@@ -1,0 +1,135 @@
+{
+  "financialEntry": {
+    "title": "Entradas financeiras",
+
+    "titles": {
+      "new": "Nova transação",
+      "edit": "Editar transação"
+    },
+
+    "fields": {
+      "date": "Data",
+      "type": "Tipo",
+      "status": "Status",
+      "value": "Valor",
+      "account": "Conta",
+      "description": "Descrição",
+      "plannedDate": "Data planejada",
+      "realDate": "Data real",
+      "recurrence": "Recorrência",
+      "endDate": "Data de término (opcional)",
+      "category": "Categoria",
+      "source": "Origem",
+      "paymentMethod": "Forma de pagamento",
+      "tags": "Tags",
+      "notes": "Observações",
+      "attachment": "Anexo (URL ou referência)"
+    },
+
+    "placeholders": {
+      "type": "Selecione o tipo",
+      "status": "Selecione o status",
+      "account": "Nubank, Caixa, Carteira...",
+      "description": "Salário, Aluguel, Mercado...",
+      "recurrence": "Nenhuma",
+      "category": "Selecione a categoria",
+      "source": "Selecione a origem",
+      "paymentMethod": "Selecione a forma de pagamento",
+      "tags": "Selecione as tags",
+      "notes": "Observações extras sobre a transação",
+      "attachment": "Link para nota, boleto, documento, etc."
+    },
+
+    "actions": {
+      "cancel": "Cancelar",
+      "create": "Criar transação",
+      "saveChanges": "Salvar alterações"
+    },
+
+    "types": {
+      "income": "Receita",
+      "expense": "Despesa",
+      "transfer": "Transferência"
+    },
+
+    "statuses": {
+      "planned": "Planejada",
+      "paid": "Paga",
+      "canceled": "Cancelada",
+      "pending": "Pendente",
+      "received": "Recebido",
+      "late": "Atrasado"
+    },
+
+    "recurrence": {
+      "none": "Nenhuma",
+      "monthly": "Mensal",
+      "yearly": "Anual"
+    },
+
+    "help": {
+      "value": "Use valores positivos; o tipo define se é receita ou despesa.",
+      "tags": "Use tags para agrupar transações por temas como 'Alimentação', 'Trabalho', 'Viagem', etc.",
+      "attachment": "Use para colar um link ou referência de boletos, notas e documentos."
+    },
+
+    "list": {
+      "subtitle": "Veja e gerencie todas as suas receitas e despesas.",
+      "new": "Nova transação",
+      "actions": "Ações",
+      "noDescription": "Sem descrição",
+      "noAccount": "Sem conta",
+      "noCategory": "Sem categoria",
+      "noSource": "Sem fonte",
+      "noPaymentMethod": "Sem método",
+      "filterTypePlaceholder": "Filtrar por tipo",
+      "filterTypeAll": "Todas",
+      "searchPlaceholder": "Pesquisar...",
+
+      "reconcile": "Conciliar"
+    },
+
+    "reconcile": {
+      "entry": "Operação",
+      "suggestions": "Sugestões",
+      "selected": "Selecionados",
+      "emptySelected": "Nenhum movimento selecionado ainda.",
+
+      "chooseBankMovements": "Escolha movimentos bancários",
+      "placeholders": {
+        "bankMovement": "Selecione um movimento bancário..."
+      },
+
+      "allocation": {
+        "amount": "Valor a alocar"
+      },
+
+      "actions": {
+        "add": "Adicionar",
+        "confirm": "Confirmar conciliação"
+      },
+
+      "summary": {
+        "total": "Total",
+        "allocated": "Alocado",
+        "remaining": "Restante"
+      },
+
+      "hints": {
+        "entryMany": "Você pode conciliar esta operação com um ou mais movimentos bancários (rateio).",
+        "bankMovementMany": "Selecione movimentos e informe o valor a alocar em cada um."
+      },
+
+      "errors": {
+        "generic": "Não foi possível conciliar"
+      }
+    },
+
+    "messages": {
+      "confirmDelete": "Deseja realmente excluir esta transação?",
+      "created": "Transação criada com sucesso!",
+      "updated": "Transação atualizada com sucesso!",
+      "deleted": "Transação removida com sucesso!"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "account": {
+    "title": "Contas",
+
+    "fields": {
+      "name": "Nome da conta",
+      "type": "Tipo",
+      "institution": "Instituição",
+      "initialBalance": "Saldo inicial",
+      "color": "Cor",
+      "order": "Ordem de exibição",
+      "archived": "Arquivada"
+    },
+
+    "types": {
+      "checking": "Conta corrente",
+      "savings": "Poupança",
+      "wallet": "Carteira",
+      "creditCard": "Cartão de crédito",
+      "other": "Outro"
+    },
+
+    "placeholders": {
+      "name": "Ex: Conta principal",
+      "color": "Ex: #03A9F4"
+    },
+
+    "hints": {
+      "institution": "Selecione o banco ou instituição financeira desta conta.",
+      "initialBalance": "Saldo inicial usado apenas para referência e cálculo do histórico.",
+      "order": "Número para ordenar a exibição das contas (menor vem primeiro)."
+    },
+
+    "list": {
+      "subtitle": "Gerencie suas contas bancárias, carteiras e cartões.",
+      "new": "Nova conta",
+      "showArchived": "Mostrar arquivadas",
+      "hideArchived": "Esconder arquivadas",
+      "status": "Status",
+      "active": "Ativa",
+      "archived": "Arquivada",
+      "actions": "Ações"
+    },
+
+    "messages": {
+      "created": "Conta criada com sucesso!",
+      "updated": "Conta atualizada com sucesso!",
+      "deleted": "Conta removida com sucesso!",
+      "confirmDelete": "Deseja realmente excluir esta conta?",
+
+      "createdSuccess": "Conta criada com sucesso!",
+      "createdError": "Não foi possível criar a conta.",
+
+      "updatedSuccess": "Conta atualizada com sucesso!",
+      "updatedError": "Não foi possível atualizar a conta.",
+
+      "confirmArchive": "Deseja realmente arquivar esta conta?",
+      "archivedSuccess": "Conta arquivada.",
+      "archivedError": "Não foi possível arquivar a conta.",
+
+      "confirmUnarchive": "Deseja realmente desarquivar esta conta?",
+      "unarchivedSuccess": "Conta desarquivada.",
+      "unarchivedError": "Não foi possível desarquivar a conta."
+    }
+  }
+}

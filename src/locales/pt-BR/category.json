@@ -1,0 +1,55 @@
+{
+    "category": {
+    "title": "Categorias",
+
+    "fields": {
+      "name": "Nome da categoria",
+      "type": "Tipo",
+      "description": "Descrição",
+      "parent": "Categoria pai",
+      "noParent": "Sem categoria pai",
+      "budgetLimit": "Limite de orçamento",
+      "color": "Cor",
+      "icon": "Ícone (PrimeIcons ou FontAwesome)",
+      "isFixed": "Fixa (recorrente)",
+      "isArchived": "Arquivada"
+    },
+
+    "types": {
+      "income": "Receita",
+      "expense": "Despesa",
+      "both": "Ambas"
+    },
+
+    "placeholders": {
+      "name": "Ex: Salário, Alimentação, Transporte",
+      "description": "Descrição opcional",
+      "icon": "Ex: pi pi-shopping-bag, pi pi-home"
+    },
+
+    "hints": {
+      "iconExample": "Use qualquer classe do PrimeIcons ou FontAwesome, como 'pi pi-wallet' ou 'pi pi-home'."
+    },
+
+    "list": {
+      "subtitle": "Gerencie as categorias de receitas e despesas.",
+      "new": "Nova categoria",
+      "showArchived": "Mostrar arquivadas",
+      "hideArchived": "Esconder arquivadas",
+      "status": "Status",
+      "active": "Ativa",
+      "archived": "Arquivada",
+      "actions": "Ações",
+      "fixed": "Fixa",
+      "variable": "Variável"
+    },
+
+    "messages": {
+      "created": "Categoria criada com sucesso!",
+      "updated": "Categoria atualizada com sucesso!",
+      "deleted": "Categoria removida com sucesso!",
+      "confirmDelete": "Deseja realmente excluir esta categoria?",
+      "confirmArchive": "Deseja realmente arquivar esta categoria?"
+    }
+  }
+}

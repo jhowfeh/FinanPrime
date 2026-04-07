@@ -1,0 +1,135 @@
+{
+  "financialEntry": {
+    "title": "Financial entries",
+
+    "titles": {
+      "new": "New transaction",
+      "edit": "Edit transaction"
+    },
+
+    "fields": {
+      "date": "Date",
+      "type": "Type",
+      "status": "Status",
+      "value": "Amount",
+      "account": "Account",
+      "description": "Description",
+      "plannedDate": "Planned date",
+      "realDate": "Actual date",
+      "recurrence": "Recurrence",
+      "endDate": "End date (optional)",
+      "category": "Category",
+      "source": "Source",
+      "paymentMethod": "Payment method",
+      "tags": "Tags",
+      "notes": "Notes",
+      "attachment": "Attachment (URL or reference)"
+    },
+
+    "placeholders": {
+      "type": "Select type",
+      "status": "Select status",
+      "account": "Bank account, Wallet...",
+      "description": "Salary, Rent, Groceries...",
+      "recurrence": "None",
+      "category": "Select category",
+      "source": "Select source",
+      "paymentMethod": "Select payment method",
+      "tags": "Select tags",
+      "notes": "Additional notes about the transaction",
+      "attachment": "Link to invoice, receipt, document, etc."
+    },
+
+    "actions": {
+      "cancel": "Cancel",
+      "create": "Create transaction",
+      "saveChanges": "Save changes"
+    },
+
+    "types": {
+      "income": "Income",
+      "expense": "Expense",
+      "transfer": "Transfer"
+    },
+
+    "statuses": {
+      "planned": "Planned",
+      "paid": "Paid",
+      "canceled": "Canceled",
+      "pending": "Pending",
+      "received": "Received",
+      "late": "Late"
+    },
+
+    "recurrence": {
+      "none": "None",
+      "monthly": "Monthly",
+      "yearly": "Yearly"
+    },
+
+    "help": {
+      "value": "Use positive values; the type defines whether it is income or expense.",
+      "tags": "Use tags to group transactions by topics such as 'Food', 'Work', 'Travel', etc.",
+      "attachment": "Use this field to paste a link or reference to invoices, receipts, or documents."
+    },
+
+    "list": {
+      "subtitle": "View and manage all your income and expenses.",
+      "new": "New transaction",
+      "actions": "Actions",
+      "noDescription": "No description",
+      "noAccount": "No account",
+      "noCategory": "No category",
+      "noSource": "No source",
+      "noPaymentMethod": "No payment method",
+      "filterTypePlaceholder": "Filter by type",
+      "filterTypeAll": "All",
+      "searchPlaceholder": "Search...",
+
+      "reconcile": "Reconcile"
+    },
+
+    "reconcile": {
+      "entry": "Transaction",
+      "suggestions": "Suggestions",
+      "selected": "Selected",
+      "emptySelected": "No bank movements selected yet.",
+
+      "chooseBankMovements": "Choose bank movements",
+      "placeholders": {
+        "bankMovement": "Select a bank movement..."
+      },
+
+      "allocation": {
+        "amount": "Amount to allocate"
+      },
+
+      "actions": {
+        "add": "Add",
+        "confirm": "Confirm reconciliation"
+      },
+
+      "summary": {
+        "total": "Total",
+        "allocated": "Allocated",
+        "remaining": "Remaining"
+      },
+
+      "hints": {
+        "entryMany": "You can reconcile this transaction with one or more bank movements (split allocation).",
+        "bankMovementMany": "Select bank movements and enter the amount to allocate for each one."
+      },
+
+      "errors": {
+        "generic": "Unable to reconcile"
+      }
+    },
+
+    "messages": {
+      "confirmDelete": "Do you really want to delete this transaction?",
+      "created": "Transaction created successfully!",
+      "updated": "Transaction updated successfully!",
+      "deleted": "Transaction deleted successfully!"
+    }
+  }
+}
